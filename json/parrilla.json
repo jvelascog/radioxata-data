@@ -215,7 +215,7 @@
             "id": "emision-024",
             "programa_id": "Música hecha en Pinto",
             "dia_semana": 4,
-            "hora_inicio": "19:00",
+            "hora_inicio": "20:00",
             "hora_fin": "21:00",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
