@@ -47,8 +47,15 @@
             "id": "entrevistaconlavampira",
             "nombre": "Entrevista con la Vampira",
             "descripcion": "Rox y Eugenia entrevistando a mujeres malas o malas mujeres del pasado",
-            "logo": "imagenes/programas/entrevista-con-la-vampira.jpg",
+            "logo": "imagenes/programas/entrevista-con-la-vampira.png",
             "activo": true
-        }
+        },
+        {
+            "id": "musica-hecha-en-pinto",
+            "nombre": "Música hecha en Pinto",
+            "descripcion": "Selección de música realizada en Pinto",
+            "logo": null,
+            "activo": true
+        }       
     ]
 }

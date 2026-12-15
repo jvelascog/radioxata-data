@@ -28,7 +28,7 @@
             "hora_inicio": "17:30",
             "hora_fin": "19:00",
             "periodicidad": "quincenal",
-            "fecha_referencia": "2026-12-10",
+            "fecha_referencia": "2026-12-11",
             "tipo_emision": "directo"
         },
         {
@@ -47,7 +47,7 @@
             "hora_inicio": "17:30",
             "hora_fin": "19:00",
             "periodicidad": "quincenal",
-            "fecha_referencia": "2026-12-03",
+            "fecha_referencia": "2026-12-04",
             "tipo_emision": "directo"
         },
         {
@@ -136,8 +136,9 @@
             "id": "emision-015",
             "programa_id": "hermosasypoderosas",
             "dia_semana": 4,
-            "hora_inicio": "17:30",
-            "hora_fin": "19:00",
+            "hora_inicio": "21:00",
+            "hora_fin": "22:30",
+            "periodicidad": "semanal",
             "tipo_emision": "reemision"
         },
         {
@@ -146,11 +147,12 @@
             "dia_semana": 7,
             "hora_inicio": "18:00",
             "hora_fin": "19:30",
+            "periodicidad": "semanal",
             "tipo_emision": "reemision"
         },
         {
             "id": "emision-017",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 1,
             "hora_inicio": "12:30",
             "hora_fin": "19:00",
@@ -159,7 +161,7 @@
         },
         {
             "id": "emision-018",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 1,
             "hora_inicio": "20:30",
             "hora_fin": "21:00",
@@ -168,7 +170,7 @@
         },
         {
             "id": "emision-019",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 2,
             "hora_inicio": "13:00",
             "hora_fin": "16:00",
@@ -177,7 +179,7 @@
         },
         {
             "id": "emision-020",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 2,
             "hora_inicio": "19:00",
             "hora_fin": "20:00",
@@ -186,7 +188,7 @@
         },
         {
             "id": "emision-021",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 3,
             "hora_inicio": "14:30",
             "hora_fin": "18:00",
@@ -195,7 +197,7 @@
         },
         {
             "id": "emision-022",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 3,
             "hora_inicio": "19:00",
             "hora_fin": "21:00",
@@ -204,7 +206,7 @@
         },
         {
             "id": "emision-023",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 4,
             "hora_inicio": "15:00",
             "hora_fin": "18:00",
@@ -213,7 +215,7 @@
         },
         {
             "id": "emision-024",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 4,
             "hora_inicio": "20:00",
             "hora_fin": "21:00",
@@ -222,7 +224,7 @@
         },
         {
             "id": "emision-025",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 5,
             "hora_inicio": "12:00",
             "hora_fin": "14:00",
@@ -231,16 +233,16 @@
         },
         {
             "id": "emision-026",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 5,
             "hora_inicio": "15:00",
-            "hora_fin": "18:00",
+            "hora_fin": "17:30",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
         },
         {
             "id": "emision-027",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 5,
             "hora_inicio": "19:00",
             "hora_fin": "21:00",
@@ -249,7 +251,7 @@
         },
         {
             "id": "emision-028",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 6,
             "hora_inicio": "20:00",
             "hora_fin": "21:00",
@@ -258,9 +260,9 @@
         },
         {
             "id": "emision-029",
-            "programa_id": "Música hecha en Pinto",
+            "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 7,
-            "hora_inicio": "19:00",
+            "hora_inicio": "19:30",
             "hora_fin": "20:00",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
