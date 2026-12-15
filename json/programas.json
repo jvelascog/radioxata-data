@@ -1,0 +1,54 @@
+{
+    "version": 1,
+    "programas": [
+        {
+            "id": "entre-lobas",
+            "nombre": "Entre Lobas",
+            "descripcion": "Radio feminista para reflexionar y debatir con mirada violeta",
+            "logo": "imagenes/programas/entre-lobas.png",
+            "activo": true
+        },
+        {
+            "id": "factotum",
+            "nombre": "Factotum",
+            "descripcion": "Novedades en música urbana del panorama nacional",
+            "logo": "imagenes/programas/factotum.png",
+            "activo": true
+        },
+        {
+            "id": "100fuegos",
+            "nombre": "100 Fuegos",
+            "descripcion": "Guerrilla radiofónica de la Sierra Maestra pinteña",
+            "logo": "imagenes/programas/100fuegos.png",
+            "activo": true
+        },
+        {
+            "id": "carpediem",
+            "nombre": "Carpe diem",
+            "descripcion": "Programa de actualidad, libros, museos, rutas de montaña, cultura",
+            "logo": "imagenes/programas/carpe-diem.png",
+            "activo": true
+        },
+        {
+            "id": "cosasdemayores",
+            "nombre": "Cosas de mayores",
+            "descripcion": " ",
+            "logo": "imagenes/programas/cosas-de-mayores.png",
+            "activo": true
+        },
+        {
+            "id": "hermosasypoderosas",
+            "nombre": "Hermosas y Poderosas",
+            "descripcion": "Consejo de Infancia de Pinto",
+            "logo": "imagenes/programas/hermosas-y-poderosas.png",
+            "activo": true
+        },
+        {
+            "id": "entrevistaconlavampira",
+            "nombre": "Entrevista con la Vampira",
+            "descripcion": "Rox y Eugenia entrevistando a mujeres malas o malas mujeres del pasado",
+            "logo": "imagenes/programas/entrevista-con-la-vampira.jpg",
+            "activo": true
+        }
+    ]
+}
