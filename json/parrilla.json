@@ -266,6 +266,15 @@
             "hora_fin": "20:00",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-030",
+            "programa_id": "entre-lobas",
+            "dia_semana": 5,
+            "hora_inicio": "19:00",
+            "hora_fin": "20:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
         }
     ]
 }
