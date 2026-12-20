@@ -4,16 +4,60 @@
     "emisiones": [
         {
             "id": "emision-001",
-            "programa_id": "entre-lobas",
-            "dia_semana": 4,
-            "hora_inicio": "19:00",
-            "hora_fin": "20:00",
-            "periodicidad": "quincenal",
-            "fecha_referencia": "2026-12-03",
-            "tipo_emision": "directo"
+            "programa_id": "tiempo-de-jazz",
+            "dia_semana": 1,
+            "hora_inicio": "00:00",
+            "hora_fin": "00:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
         },
         {
             "id": "emision-002",
+            "programa_id": "democrazy-now",
+            "dia_semana": 1,
+            "hora_inicio": "08:30",
+            "hora_fin": "09:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-003",
+            "programa_id": "carne-cruda",
+            "dia_semana": 1,
+            "hora_inicio": "10:00",
+            "hora_fin": "11:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-004",
+            "programa_id": "tiempo-de-jazz",
+            "dia_semana": 1,
+            "hora_inicio": "11:30",
+            "hora_fin": "14:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-005",
+            "programa_id": "la-voz-de-la-verdad",
+            "dia_semana": 1,
+            "hora_inicio": "16:30",
+            "hora_fin": "17:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-006",
+            "programa_id": "musica-hecha-en-pinto",
+            "dia_semana": 1,
+            "hora_inicio": "17:30",
+            "hora_fin": "19:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-007",
             "programa_id": "100fuegos",
             "dia_semana": 1,
             "hora_inicio": "19:00",
@@ -22,145 +66,7 @@
             "tipo_emision": "directo"
         },
         {
-            "id": "emision-003",
-            "programa_id": "carpediem",
-            "dia_semana": 5,
-            "hora_inicio": "17:30",
-            "hora_fin": "19:00",
-            "periodicidad": "quincenal",
-            "fecha_referencia": "2026-12-11",
-            "tipo_emision": "directo"
-        },
-        {
-            "id": "emision-004",
-            "programa_id": "cosasdemayores",
-            "dia_semana": 4,
-            "hora_inicio": "18:00",
-            "hora_fin": "19:00",
-            "periodicidad": "semanal",
-            "tipo_emision": "directo"
-        },
-        {
-            "id": "emision-005",
-            "programa_id": "hermosasypoderosas",
-            "dia_semana": 5,
-            "hora_inicio": "17:30",
-            "hora_fin": "19:00",
-            "periodicidad": "quincenal",
-            "fecha_referencia": "2026-12-04",
-            "tipo_emision": "directo"
-        },
-        {
-            "id": "emision-006",
-            "programa_id": "entrevistaconlavampira",
-            "dia_semana": 4,
-            "hora_inicio": "19:00",
-            "hora_fin": "20:00",
-            "periodicidad": "quincenal",
-            "fecha_referencia": "2026-12-10",
-            "tipo_emision": "directo"
-        },
-        {
-            "id": "emision-007",
-            "programa_id": "factotum",
-            "dia_semana": 2,
-            "hora_inicio": "21:00",
-            "hora_fin": "22:30",
-            "periodicidad": "semanal",
-            "tipo_emision": "reemision"
-        },
-        {
             "id": "emision-008",
-            "programa_id": "factotum",
-            "dia_semana": 4,
-            "hora_inicio": "06:30",
-            "hora_fin": "08:30",
-            "periodicidad": "semanal",
-            "tipo_emision": "reemision"
-        },
-        {
-            "id": "emision-009",
-            "programa_id": "factotum",
-            "dia_semana": 6,
-            "hora_inicio": "12:30",
-            "hora_fin": "14:30",
-            "periodicidad": "semanal",
-            "tipo_emision": "reemision"
-        },
-        {
-            "id": "emision-010",
-            "programa_id": "100fuegos",
-            "dia_semana": 5,
-            "hora_inicio": "07:00",
-            "hora_fin": "08:30",
-            "periodicidad": "semanal",
-            "tipo_emision": "reemision"
-        },
-        {
-            "id": "emision-011",
-            "programa_id": "100fuegos",
-            "dia_semana": 7,
-            "hora_inicio": "11:00",
-            "hora_fin": "12:30",
-            "periodicidad": "semanal",
-            "tipo_emision": "reemision"
-        },
-        {
-            "id": "emision-012",
-            "programa_id": "carpediem",
-            "dia_semana": 2,
-            "hora_inicio": "11:30",
-            "hora_fin": "13:00",
-            "periodicidad": "semanal",
-            "tipo_emision": "reemision"
-        },
-        {
-            "id": "emision-013",
-            "programa_id": "carpediem",
-            "dia_semana": 7,
-            "hora_inicio": "09:30",
-            "hora_fin": "11:00",
-            "periodicidad": "semanal",
-            "tipo_emision": "reemision"
-        },
-        {
-            "id": "emision-014",
-            "programa_id": "cosasdemayores",
-            "dia_semana": 6,
-            "hora_inicio": "09:30",
-            "hora_fin": "10:30",
-            "periodicidad": "semanal",
-            "tipo_emision": "reemision"
-        },
-        {
-            "id": "emision-015",
-            "programa_id": "hermosasypoderosas",
-            "dia_semana": 4,
-            "hora_inicio": "21:00",
-            "hora_fin": "22:30",
-            "periodicidad": "semanal",
-            "tipo_emision": "reemision"
-        },
-        {
-            "id": "emision-016",
-            "programa_id": "hermosasypoderosas",
-            "dia_semana": 7,
-            "hora_inicio": "18:00",
-            "hora_fin": "19:30",
-            "periodicidad": "semanal",
-            "tipo_emision": "reemision"
-        },
-        {
-            "id": "emision-017",
-            "programa_id": "musica-hecha-en-pinto",
-            "dia_semana": 1,
-            "hora_inicio": "12:30",
-            "hora_fin": "19:00",
-            "periodicidad": "semanal",
-            "tipo_emision": "directo"
-        },
-        {
-            "id": "emision-018",
             "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 1,
             "hora_inicio": "20:30",
@@ -169,54 +75,144 @@
             "tipo_emision": "directo"
         },
         {
-            "id": "emision-019",
-            "programa_id": "musica-hecha-en-pinto",
+            "id": "emision-009",
+            "programa_id": "barrio-canino",
+            "dia_semana": 1,
+            "hora_inicio": "21:00",
+            "hora_fin": "24:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-010",
+            "programa_id": "democrazy-now",
             "dia_semana": 2,
-            "hora_inicio": "13:00",
-            "hora_fin": "16:00",
+            "hora_inicio": "08:30",
+            "hora_fin": "09:00",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
         },
         {
-            "id": "emision-020",
+            "id": "emision-011",
+            "programa_id": "carne-cruda",
+            "dia_semana": 2,
+            "hora_inicio": "10:00",
+            "hora_fin": "11:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-012",
+            "programa_id": "la-luna-sale-a-tiempo",
+            "dia_semana": 2,
+            "hora_inicio": "11:30",
+            "hora_fin": "13:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-013",
             "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 2,
-            "hora_inicio": "19:00",
+            "hora_inicio": "16:30",
+            "hora_fin": "18:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-014",
+            "programa_id": "cartografias-comunitarias",
+            "dia_semana": 2,
+            "hora_inicio": "18:30",
             "hora_fin": "20:00",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
         },
         {
+            "id": "emision-015",
+            "programa_id": "musica-hecha-en-pinto",
+            "dia_semana": 2,
+            "hora_inicio": "20:00",
+            "hora_fin": "21:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-016",
+            "programa_id": "cuadernos-de-rodaje",
+            "dia_semana": 2,
+            "hora_inicio": "21:00",
+            "hora_fin": "23:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-017",
+            "programa_id": "musica-hecha-en-pinto",
+            "dia_semana": 2,
+            "hora_inicio": "23:00",
+            "hora_fin": "24:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-018",
+            "programa_id": "democrazy-now",
+            "dia_semana": 3,
+            "hora_inicio": "08:30",
+            "hora_fin": "09:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-019",
+            "programa_id": "carne-cruda",
+            "dia_semana": 3,
+            "hora_inicio": "10:00",
+            "hora_fin": "11:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-020",
+            "programa_id": "tropikalia-musica-caribeña",
+            "dia_semana": 3,
+            "hora_inicio": "11:30",
+            "hora_fin": "13:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
             "id": "emision-021",
             "programa_id": "musica-hecha-en-pinto",
             "dia_semana": 3,
-            "hora_inicio": "14:30",
+            "hora_inicio": "16:30",
             "hora_fin": "18:00",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
         },
         {
             "id": "emision-022",
-            "programa_id": "musica-hecha-en-pinto",
+            "programa_id": "medicos-mundi",
             "dia_semana": 3,
-            "hora_inicio": "19:00",
-            "hora_fin": "21:00",
+            "hora_inicio": "18:00",
+            "hora_fin": "19:00",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
         },
         {
             "id": "emision-023",
-            "programa_id": "musica-hecha-en-pinto",
-            "dia_semana": 4,
-            "hora_inicio": "15:00",
-            "hora_fin": "18:00",
+            "programa_id": "el-laberinto-musical",
+            "dia_semana": 3,
+            "hora_inicio": "19:00",
+            "hora_fin": "20:00",
             "periodicidad": "semanal",
-            "tipo_emision": "directo"
+            "tipo_emision": "reemision"
         },
         {
             "id": "emision-024",
             "programa_id": "musica-hecha-en-pinto",
-            "dia_semana": 4,
+            "dia_semana": 3,
             "hora_inicio": "20:00",
             "hora_fin": "21:00",
             "periodicidad": "semanal",
@@ -224,55 +220,390 @@
         },
         {
             "id": "emision-025",
-            "programa_id": "musica-hecha-en-pinto",
-            "dia_semana": 5,
-            "hora_inicio": "12:00",
-            "hora_fin": "14:00",
+            "programa_id": "sin-filtro-con",
+            "dia_semana": 3,
+            "hora_inicio": "21:00",
+            "hora_fin": "22:30",
             "periodicidad": "semanal",
-            "tipo_emision": "directo"
+            "tipo_emision": "reemision"
         },
         {
             "id": "emision-026",
             "programa_id": "musica-hecha-en-pinto",
-            "dia_semana": 5,
-            "hora_inicio": "15:00",
-            "hora_fin": "17:30",
+            "dia_semana": 3,
+            "hora_inicio": "22:30",
+            "hora_fin": "24:00",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
         },
         {
             "id": "emision-027",
-            "programa_id": "musica-hecha-en-pinto",
-            "dia_semana": 5,
-            "hora_inicio": "19:00",
-            "hora_fin": "21:00",
+            "programa_id": "democrazy-now",
+            "dia_semana": 4,
+            "hora_inicio": "08:30",
+            "hora_fin": "09:00",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
         },
         {
             "id": "emision-028",
-            "programa_id": "musica-hecha-en-pinto",
-            "dia_semana": 6,
-            "hora_inicio": "20:00",
-            "hora_fin": "21:00",
+            "programa_id": "carne-cruda",
+            "dia_semana": 4,
+            "hora_inicio": "10:00",
+            "hora_fin": "11:30",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
         },
         {
             "id": "emision-029",
-            "programa_id": "musica-hecha-en-pinto",
-            "dia_semana": 7,
-            "hora_inicio": "19:30",
-            "hora_fin": "20:00",
+            "programa_id": "el-horizonte-de-africa",
+            "dia_semana": 4,
+            "hora_inicio": "11:30",
+            "hora_fin": "12:30",
             "periodicidad": "semanal",
             "tipo_emision": "directo"
         },
         {
             "id": "emision-030",
+            "programa_id": "el-laberinto-musical",
+            "dia_semana": 4,
+            "hora_inicio": "12:30",
+            "hora_fin": "13:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-031",
+            "programa_id": "sangre-fucsia",
+            "dia_semana": 4,
+            "hora_inicio": "14:00",
+            "hora_fin": "15:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-032",
+            "programa_id": "musica-hecha-en-pinto",
+            "dia_semana": 4,
+            "hora_inicio": "16:30",
+            "hora_fin": "18:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-033",
             "programa_id": "entre-lobas",
+            "dia_semana": 4,
+            "hora_inicio": "18:00",
+            "hora_fin": "19:30",
+            "periodicidad": "quincenal",
+            "fecha_referencia": "2026-12-03",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-034",
+            "programa_id": "musica-hecha-en-pinto",
+            "dia_semana": 4,
+            "hora_inicio": "19:30",
+            "hora_fin": "20:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-035",
+            "programa_id": "variopinto",
+            "dia_semana": 4,
+            "hora_inicio": "20:30",
+            "hora_fin": "22:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-036",
+            "programa_id": "verdad-o-invent",
+            "dia_semana": 4,
+            "hora_inicio": "22:00",
+            "hora_fin": "23:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-037",
+            "programa_id": "musica-hecha-en-pinto",
+            "dia_semana": 4,
+            "hora_inicio": "23:00",
+            "hora_fin": "24:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-038",
+            "programa_id": "democrazy-now",
+            "dia_semana": 5,
+            "hora_inicio": "08:30",
+            "hora_fin": "09:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-039",
+            "programa_id": "de-viernes-con-alvaro",
+            "dia_semana": 5,
+            "hora_inicio": "10:00",
+            "hora_fin": "12:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-040",
+            "programa_id": "ovejas-negrax",
+            "dia_semana": 5,
+            "hora_inicio": "12:30",
+            "hora_fin": "13:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-041",
+            "programa_id": "con-mayor-voz",
+            "dia_semana": 5,
+            "hora_inicio": "13:30",
+            "hora_fin": "14:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-042",
+            "programa_id": "la-linterna-de-diogenes",
+            "dia_semana": 5,
+            "hora_inicio": "14:30",
+            "hora_fin": "16:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-043",
+            "programa_id": "musica-hecha-en-pinto",
+            "dia_semana": 5,
+            "hora_inicio": "16:30",
+            "hora_fin": "17:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-044",
+            "programa_id": "carpediem",
+            "dia_semana": 5,
+            "hora_inicio": "17:30",
+            "hora_fin": "18:30",
+            "periodicidad": "quincenal",
+            "fecha_referencia": "2026-12-11",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-045",
+            "programa_id": "y-como-estas",
+            "dia_semana": 5,
+            "hora_inicio": "18:30",
+            "hora_fin": "20:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-046",
+            "programa_id": "sangre-fucsia",
+            "dia_semana": 5,
+            "hora_inicio": "20:00",
+            "hora_fin": "21:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-047",
+            "programa_id": "musica-hecha-en-pinto",
+            "dia_semana": 5,
+            "hora_inicio": "21:00",
+            "hora_fin": "22:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-048",
+            "programa_id": "noviembre-nocturno",
+            "dia_semana": 5,
+            "hora_inicio": "22:00",
+            "hora_fin": "24:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-049",
+            "programa_id": "barrio-canino",
             "dia_semana": 6,
+            "hora_inicio": "09:00",
+            "hora_fin": "12:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-050",
+            "programa_id": "cuadernos-de-rodaje",
+            "dia_semana": 6,
+            "hora_inicio": "12:30",
+            "hora_fin": "14:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-051",
+            "programa_id": "variopinto",
+            "dia_semana": 6,
+            "hora_inicio": "14:30",
+            "hora_fin": "16:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-052",
+            "programa_id": "la-voz-de-la-verdad",
+            "dia_semana": 6,
+            "hora_inicio": "16:30",
+            "hora_fin": "17:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-053",
+            "programa_id": "musica-hecha-en-pinto",
+            "dia_semana": 6,
+            "hora_inicio": "17:30",
+            "hora_fin": "18:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-054",
+            "programa_id": "tropikalia-musica-caribeña",
+            "dia_semana": 6,
+            "hora_inicio": "18:00",
+            "hora_fin": "20:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-055",
+            "programa_id": "con-mayor-voz",
+            "dia_semana": 6,
+            "hora_inicio": "20:00",
+            "hora_fin": "21:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-056",
+            "programa_id": "musica-hecha-en-pinto",
+            "dia_semana": 6,
+            "hora_inicio": "21:00",
+            "hora_fin": "22:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-057",
+            "programa_id": "la-linterna-de-diogenes",
+            "dia_semana": 6,
+            "hora_inicio": "22:00",
+            "hora_fin": "23:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-058",
+            "programa_id": "musica-hecha-en-pinto",
+            "dia_semana": 6,
+            "hora_inicio": "23:30",
+            "hora_fin": "24:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-059",
+            "programa_id": "carpediem",
+            "dia_semana": 7,
+            "hora_inicio": "09:30",
+            "hora_fin": "10:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-060",
+            "programa_id": "100fuegos",
+            "dia_semana": 7,
+            "hora_inicio": "11:00",
+            "hora_fin": "12:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-061",
+            "programa_id": "el-laberinto-musical",
+            "dia_semana": 7,
+            "hora_inicio": "12:30",
+            "hora_fin": "13:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-062",
+            "programa_id": "cartografias-comunitarias",
+            "dia_semana": 7,
+            "hora_inicio": "14:00",
+            "hora_fin": "15:30",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-063",
+            "programa_id": "entre-lobas",
+            "dia_semana": 7,
+            "hora_inicio": "16:30",
+            "hora_fin": "18:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-064",
+            "programa_id": "ovejas-negrax",
+            "dia_semana": 7,
+            "hora_inicio": "18:00",
+            "hora_fin": "19:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "directo"
+        },
+        {
+            "id": "emision-065",
+            "programa_id": "verdad-o-invent",
+            "dia_semana": 7,
             "hora_inicio": "19:00",
             "hora_fin": "20:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-066",
+            "programa_id": "la-luna-sale-a-tiempo",
+            "dia_semana": 7,
+            "hora_inicio": "20:00",
+            "hora_fin": "22:00",
+            "periodicidad": "semanal",
+            "tipo_emision": "reemision"
+        },
+        {
+            "id": "emision-067",
+            "programa_id": "tiempo-de-jazz",
+            "dia_semana": 7,
+            "hora_inicio": "22:00",
+            "hora_fin": "24:00",
             "periodicidad": "semanal",
             "tipo_emision": "reemision"
         }
