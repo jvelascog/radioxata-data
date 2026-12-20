@@ -9,13 +9,6 @@
             "activo": true
         },
         {
-            "id": "factotum",
-            "nombre": "Factotum",
-            "descripcion": "Novedades en música urbana del panorama nacional",
-            "logo": "imagenes/programas/factotum.png",
-            "activo": true
-        },
-        {
             "id": "100fuegos",
             "nombre": "100 Fuegos",
             "descripcion": "Guerrilla radiofónica de la Sierra Maestra pinteña",
@@ -30,32 +23,165 @@
             "activo": true
         },
         {
-            "id": "cosasdemayores",
-            "nombre": "Cosas de mayores",
-            "descripcion": " ",
-            "logo": "imagenes/programas/cosas-de-mayores.png",
-            "activo": true
-        },
-        {
-            "id": "hermosasypoderosas",
-            "nombre": "Hermosas y Poderosas",
-            "descripcion": "Consejo de Infancia de Pinto",
-            "logo": "imagenes/programas/hermosas-y-poderosas.png",
-            "activo": true
-        },
-        {
-            "id": "entrevistaconlavampira",
-            "nombre": "Entrevista con la Vampira",
-            "descripcion": "Rox y Eugenia entrevistando a mujeres malas o malas mujeres del pasado",
-            "logo": "imagenes/programas/entrevista-con-la-vampira.png",
-            "activo": true
-        },
-        {
             "id": "musica-hecha-en-pinto",
             "nombre": "Música hecha en Pinto",
             "descripcion": "Selección de música realizada en Pinto",
             "logo": null,
             "activo": true
-        }       
+        },
+        {
+            "id": "democrazy-now",
+            "nombre": "Democrazy Now",
+            "descripcion": "Democracy Now! es un programa galardonado, independiente",
+            "logo":"imagenes/programas/democrazy-now.jpg" ,
+            "activo": true
+        },      
+        {
+            "id": "carne-cruda",
+            "nombre": "Carne Cruda",
+            "descripcion": "La república independiente de la radio",
+            "logo":"imagenes/programas/carne-cruda.png" ,
+            "activo": true
+        },       
+        {
+            "id": "tiempo-de-jazz",
+            "nombre": "Tiempo de Jazz",
+            "descripcion": "Música de Jazz ",
+            "logo":"imagenes/programas/tiempo-de-jazz.jpg" ,
+            "activo": true
+        },       
+        {
+            "id": "la-luna-sale-a-tiempo",
+            "nombre": "La Luna Sale a Tiempo",
+            "descripcion": "Programa con fomrato de revista del colectivo LUSATI ",
+            "logo":"imagenes/programas/la-luna-sabe-a-tiempo.jpeg" ,
+            "activo": true
+        },       
+        {
+            "id": "tropikalia-musica-caribeña",
+            "nombre": "Tropikalia. Música caribeña",
+            "descripcion": "Música caribeña a través de Radio Siberia ",
+            "logo":"imagenes/programas/tropikalia-música-caribeña.jpg" ,
+            "activo": true
+        },      
+        {
+            "id": "el-horizonte-de-africa",
+            "nombre": "El horizonte de África",
+            "descripcion": "Cultura africana ",
+            "logo":"imagenes/programas/el-horizonte-de-áfrica.jpg" ,
+            "activo": true
+        },       
+        {
+            "id": "el-laberinto-musical",
+            "nombre": "El laberinto musical",
+            "descripcion": " ",
+            "logo":null ,
+            "activo": true
+        },      
+        {
+            "id": "de-viernes-con-alvaro",
+            "nombre": "De viernes con Álvaro",
+            "descripcion": "Entrevistas ",
+            "logo":null ,
+            "activo": true
+        },      
+        {
+            "id": "ovejas-negrax",
+            "nombre": "Ovejas Negrax",
+            "descripcion": "Música Ska, Rocksteady, Skinhead Reggae, soul",
+            "logo":"imagenes/programas/ovejas-negrax.jpg" ,
+            "activo": true
+        },      
+        {
+            "id": "cuadernos-de-rodaje",
+            "nombre": "Cuadernos de Rodaje",
+            "descripcion": " ",
+            "logo":null ,
+            "activo": true
+        },      
+        {
+            "id": "sangre-fucsia",
+            "nombre": "Sangre Fucsia",
+            "descripcion": "Fanzine sonoro feminista de Ágora Sol Radio ",
+            "logo":"imagenes/programas/sangre-fucsia.jpg",
+            "activo": true
+        },      
+        {
+            "id": "con-mayor-voz",
+            "nombre": "Con Mayor Voz",
+            "descripcion": "Programa comunitario de las Lideresas de Villaverde en OMC Radio ",
+            "logo":"imagenes/programas/con-mayor-voz.webp" ,
+            "activo": true
+        }, 
+        {
+            "id": "la-linterna-de-diogenes",
+            "nombre": "La Linterna de Diógenes",
+            "descripcion": "La Historia desde abajo",
+            "logo":"imagenes/programas/la-linterna-de-diógenes.jpg" ,
+            "activo": true
+        },      
+        {
+            "id": "variopinto",
+            "nombre": "Variopinto",
+            "descripcion": "Talento literario en Pinto",
+            "logo":null ,
+            "activo": true
+        },
+        {
+            "id": "cartografias-comunitarias",
+            "nombre": "Cartografías Comunitarias",
+            "descripcion": " ",
+            "logo":null ,
+            "activo": true
+        },      
+        {
+            "id": "la-voz-de-la-verdad",
+            "nombre": "La Voz de la Verdad",
+            "descripcion": " Entrevistas sin filtros, actualidad sin maquillaje",
+            "logo":null ,
+            "activo": true
+        },       
+        {
+            "id": "medicos-mundi",
+            "nombre": "Médicos Mundi",
+            "descripcion": " ",
+            "logo":null ,
+            "activo": true
+        },
+        {
+            "id": "y-como-estas",
+            "nombre": "Y ¿cómo estás?",
+            "descripcion": " ",
+            "logo":null,
+            "activo": true
+        },
+        {
+            "id": "verdad-o-invent",
+            "nombre": "Verdad o Invent",
+            "descripcion": " ",
+            "logo":null ,
+            "activo": true
+        },
+        {
+            "id": "barrio-canino",
+            "nombre": "Barrio Canino",
+            "descripcion": "Monográficos y entrevistas a movimientos sociales",
+            "logo":"imagenes/programas/barrio-canino.jpg" ,
+            "activo": true
+        },
+        {
+            "id": "sin-filtro-con",
+            "nombre": "Sin Filtro Con",
+            "descripcion": " ",
+            "logo":null ,
+            "activo": true
+        },
+        {
+            "id": "noviembre-nocturno",
+            "nombre": "Noviembre Nocturno",
+            "descripcion": " ",
+            "logo":"imagenes/programas/colaboracion.jpg",
+            "activo": true
+        }
     ]
 }
