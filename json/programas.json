@@ -33,7 +33,7 @@
             "id": "democrazy-now",
             "nombre": "Democrazy Now",
             "descripcion": "Democracy Now! es un programa galardonado, independiente",
-            "logo":"imagenes/programas/democrazy-now.jpg" ,
+            "logo":"imagenes/programas/democrazy-now.png" ,
             "activo": true
         },      
         {
@@ -47,28 +47,28 @@
             "id": "tiempo-de-jazz",
             "nombre": "Tiempo de Jazz",
             "descripcion": "Música de Jazz ",
-            "logo":"imagenes/programas/tiempo-de-jazz.jpg" ,
+            "logo":"imagenes/programas/tiempo-de-jazz.png" ,
             "activo": true
         },       
         {
             "id": "la-luna-sale-a-tiempo",
             "nombre": "La Luna Sale a Tiempo",
             "descripcion": "Programa con fomrato de revista del colectivo LUSATI ",
-            "logo":"imagenes/programas/la-luna-sabe-a-tiempo.jpeg" ,
+            "logo":"imagenes/programas/la-luna-sabe-a-tiempo.png" ,
             "activo": true
         },       
         {
             "id": "tropikalia-musica-caribeña",
             "nombre": "Tropikalia. Música caribeña",
             "descripcion": "Música caribeña a través de Radio Siberia ",
-            "logo":"imagenes/programas/tropikalia-música-caribeña.jpg" ,
+            "logo":"imagenes/programas/tropikalia-música-caribena.png" ,
             "activo": true
         },      
         {
             "id": "el-horizonte-de-africa",
             "nombre": "El horizonte de África",
             "descripcion": "Cultura africana ",
-            "logo":"imagenes/programas/el-horizonte-de-áfrica.jpg" ,
+            "logo":"imagenes/programas/el-horizonte-de-áfrica.png" ,
             "activo": true
         },       
         {
@@ -89,7 +89,7 @@
             "id": "ovejas-negrax",
             "nombre": "Ovejas Negrax",
             "descripcion": "Música Ska, Rocksteady, Skinhead Reggae, soul",
-            "logo":"imagenes/programas/ovejas-negrax.jpg" ,
+            "logo":"imagenes/programas/ovejas-negrax.png" ,
             "activo": true
         },      
         {
@@ -103,21 +103,21 @@
             "id": "sangre-fucsia",
             "nombre": "Sangre Fucsia",
             "descripcion": "Fanzine sonoro feminista de Ágora Sol Radio ",
-            "logo":"imagenes/programas/sangre-fucsia.jpg",
+            "logo":"imagenes/programas/sangre-fucsia.png",
             "activo": true
         },      
         {
             "id": "con-mayor-voz",
             "nombre": "Con Mayor Voz",
             "descripcion": "Programa comunitario de las Lideresas de Villaverde en OMC Radio ",
-            "logo":"imagenes/programas/con-mayor-voz.webp" ,
+            "logo":"imagenes/programas/con-mayor-voz.png" ,
             "activo": true
         }, 
         {
             "id": "la-linterna-de-diogenes",
             "nombre": "La Linterna de Diógenes",
             "descripcion": "La Historia desde abajo",
-            "logo":"imagenes/programas/la-linterna-de-diógenes.jpg" ,
+            "logo":"imagenes/programas/la-linterna-de-diogenes.png" ,
             "activo": true
         },      
         {
@@ -166,7 +166,7 @@
             "id": "barrio-canino",
             "nombre": "Barrio Canino",
             "descripcion": "Monográficos y entrevistas a movimientos sociales",
-            "logo":"imagenes/programas/barrio-canino.jpg" ,
+            "logo":"imagenes/programas/barrio-canino.png" ,
             "activo": true
         },
         {
@@ -180,7 +180,7 @@
             "id": "noviembre-nocturno",
             "nombre": "Noviembre Nocturno",
             "descripcion": " ",
-            "logo":"imagenes/programas/colaboracion.jpg",
+            "logo":"imagenes/programas/colaboracion.png",
             "activo": true
         }
     ]
