@@ -26,7 +26,7 @@
             "id": "musica-hecha-en-pinto",
             "nombre": "Música hecha en Pinto",
             "descripcion": "Selección de música realizada en Pinto",
-            "logo": null,
+            "logo": "imagenes/programas/logo-generico.png",
             "activo": true
         },
         {
@@ -75,14 +75,14 @@
             "id": "el-laberinto-musical",
             "nombre": "El laberinto musical",
             "descripcion": " ",
-            "logo":null ,
+            "logo":"imagenes/programas/logo-generico.png" ,
             "activo": true
         },      
         {
             "id": "de-viernes-con-alvaro",
             "nombre": "De viernes con Álvaro",
             "descripcion": "Entrevistas ",
-            "logo":null ,
+            "logo":"imagenes/programas/logo-generico.png" ,
             "activo": true
         },      
         {
@@ -96,7 +96,7 @@
             "id": "cuadernos-de-rodaje",
             "nombre": "Cuadernos de Rodaje",
             "descripcion": " ",
-            "logo":null ,
+            "logo":"imagenes/programas/logo-generico.png" ,
             "activo": true
         },      
         {
@@ -124,42 +124,42 @@
             "id": "variopinto",
             "nombre": "Variopinto",
             "descripcion": "Talento literario en Pinto",
-            "logo":null ,
+            "logo":"imagenes/programas/logo-generico.png" ,
             "activo": true
         },
         {
             "id": "cartografias-comunitarias",
             "nombre": "Cartografías Comunitarias",
             "descripcion": " ",
-            "logo":null ,
+            "logo":"imagenes/programas/logo-generico.png",
             "activo": true
         },      
         {
             "id": "la-voz-de-la-verdad",
             "nombre": "La Voz de la Verdad",
             "descripcion": " Entrevistas sin filtros, actualidad sin maquillaje",
-            "logo":null ,
+            "logo":"imagenes/programas/logo-generico.png" ,
             "activo": true
         },       
         {
             "id": "medicos-mundi",
             "nombre": "Médicos Mundi",
             "descripcion": " ",
-            "logo":null ,
+            "logo":"imagenes/programas/logo-generico.png" ,
             "activo": true
         },
         {
             "id": "y-como-estas",
             "nombre": "Y ¿cómo estás?",
             "descripcion": " ",
-            "logo":null,
+            "logo":"imagenes/programas/logo-generico.png",
             "activo": true
         },
         {
             "id": "verdad-o-invent",
             "nombre": "Verdad o Invent",
             "descripcion": " ",
-            "logo":null ,
+            "logo":"imagenes/programas/logo-generico.png" ,
             "activo": true
         },
         {
@@ -173,7 +173,7 @@
             "id": "sin-filtro-con",
             "nombre": "Sin Filtro Con",
             "descripcion": " ",
-            "logo":null ,
+            "logo":"imagenes/programas/logo-generico.png" ,
             "activo": true
         },
         {
